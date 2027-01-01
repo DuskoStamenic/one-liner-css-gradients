@@ -2,7 +2,7 @@
 
 A gallery and generator for gradient effects that each fit in a single `background-image` declaration. One self-contained HTML file — no build step, no dependencies to install, works offline.
 
-![The Pie slice gradient filling the left of the screen, with its CSS, controls and the library in a panel on the right](docs/preview.png)
+![The Vertical fade gradient filling the left of the screen, with its CSS, controls and the library in a panel on the right](docs/screenshot.png)
 
 ## What's in it
 
