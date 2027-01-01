@@ -2,11 +2,11 @@
 
 A gallery and generator for gradient effects that each fit in a single `background-image` declaration. One self-contained HTML file — no build step, no dependencies to install, works offline.
 
-![The gallery, showing the side library and a Pie slice preview](docs/preview.png)
+![The Pie slice gradient filling the left of the screen, with its CSS, controls and the library in a panel on the right](docs/preview.png)
 
 ## What's in it
 
-Twelve hand-written gradients ship in the library on the left. Pick one and it fills the preview, with its declaration below and a button to copy it:
+Twelve hand-written gradients ship in the library. Pick one and it fills the full height of the screen, with its declaration in the panel beside it and a button to copy it. On smaller screens the gradient sits on top and stays in view while you browse:
 
 ```css
 background-image: conic-gradient(blueviolet 120deg, lightblue 120deg 240deg, transparent 240deg);
@@ -42,7 +42,8 @@ Open `index.html` in a browser. That's the whole setup.
 
 | Key | |
 |---|---|
-| <kbd>↑</kbd> <kbd>↓</kbd> | previous / next effect |
+| <kbd>←</kbd> <kbd>→</kbd> | previous / next effect |
+| <kbd>↑</kbd> <kbd>↓</kbd> | up / down a row in the library |
 | <kbd>G</kbd> | generate a new effect |
 | <kbd>R</kbd> | recolor the current one |
 | <kbd>S</kbd> | swap its two colours |
